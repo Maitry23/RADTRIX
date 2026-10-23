@@ -4906,16 +4906,14 @@ section,
     max-height: 100%;
     max-width: 100%;
     width: auto;
-    height: auto;
+    height: 100%;
     
 }
 .electrocontainer{
   display: flex;
   justify-content: center;
 }
-.product-column {
-    height: 900px;
-}
+
 .loading,
 .error-message,
 .sent-message {
